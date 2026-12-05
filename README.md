@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 # 💫 About Me:
-I'm currently working on Applied AI applications, multi-agent systems, and scalable backend architectures.<br><br>I'm looking to collaborate on Generative AI, backend engineering, and open-source projects.<br><br>I'm interested in distributed systems, system design, and production-grade application development.<br><br>I'm currently learning LLM Engineering, RAG, LangGraph, Microservices, and Cloud Architecture.<br><br>Ask me about Applied AI, Python, C++, Node.js, REST APIs, Backend Development, and System Design.<br><br>I enjoy turning complex ideas into real-world products and building innovative solutions through hackathons.
+I'm currently working on Applied AI applications, multi-agent systems, and scalable backend architectures.I'm looking to collaborate on Generative AI, backend engineering, and open-source projects.I'm interested in distributed systems, system design, and production-grade application development.I'm currently learning LLM Engineering, RAG, LangGraph, Microservices, and Cloud Architecture.Ask me about Applied AI, Python, C++, Node.js, REST APIs, Backend Development, and System Design.I enjoy turning complex ideas into real-world products and building innovative solutions through hackathons.
 
 
 ## 🌐 Socials:
